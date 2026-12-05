@@ -6,7 +6,6 @@ body {
 
 }
 .recipes-list li {
-    box-sizing: border-box;
     background-color: aquamarine;
     border: 1px solid black;
     list-style: none;
@@ -18,19 +17,17 @@ body {
 ul.recipes-list {
     max-width: 300px;
     padding: 0px;
-    margin: auto;
+    margin: 0 auto;
 }
 
 .recipes-title {
     text-align: center;
     background-color: aquamarine;
     border: 2px solid black;
-    padding-top: 8px;
-    padding-bottom: 8px;
+    padding: 8px 0px;
 }
 
 a {
-    width: fit-content;
     background-color: whitesmoke;
     display: inline-block;
     margin: 0.5em;
@@ -40,6 +37,8 @@ a {
 }
 
 img {
+    box-sizing: border-box;
+    display: block;
     margin: 0.5em;
     border: 2px solid aquamarine;
 }
