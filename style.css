@@ -1,0 +1,54 @@
+body {
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+
+}
+.recipes-list li {
+    box-sizing: border-box;
+    background-color: aquamarine;
+    border: 1px solid black;
+    list-style: none;
+    margin: 0.25em;
+    padding: 16px;
+    text-align: center;
+}
+
+ul.recipes-list {
+    max-width: 300px;
+    padding: 0px;
+    margin: auto;
+}
+
+.recipes-title {
+    text-align: center;
+    background-color: aquamarine;
+    border: 2px solid black;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+a {
+    width: fit-content;
+    background-color: whitesmoke;
+    display: inline-block;
+    margin: 0.5em;
+    padding: 8px;
+    color: black;
+    border: 2px solid aquamarine;
+}
+
+img {
+    margin: 0.5em;
+    border: 2px solid aquamarine;
+}
+
+.ingredients-list li {
+    list-style: circle;
+}
+
+h2, h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
